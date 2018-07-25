@@ -1,0 +1,31 @@
+This is the notes I wrote while reading: https://mapr.com/blog/in-depth-look-hbase-architecture/
+
+A *region* contains all rows in the table between the region’s start key and end key. Regions are assigned to the nodes in the cluster, called “Region Servers,” and these serve data for reads and writes. A region server can serve about 1,000 regions (which may belong to the same table or different tables).
+
+This is what happens the first time a client reads or writes to HBase:
+	1. The client gets the Region server that hosts the *META* table from ZooKeeper.
+	2. The client will query the .META. server to get the region server corresponding to the row key it wants to access. The client caches this information along with the META table location.
+	3. It will get the Row from the corresponding Region Server.
+
+
+A *Region Server* runs on an HDFS data node and has the following components:
+	* WAL: Write Ahead Log is a file on the distributed file system. The WAL is used to store new data that hasn't yet been persisted to permanent storage; it is used for recovery in the case of failure.
+	* BlockCache: is the read cache. It stores frequently read data in memory. Least Recently Used data is evicted when full.
+	* MemStore: is the write cache. It stores new data which has not yet been written to disk. It is sorted before writing to disk. There is one MemStore per column family per region.
+	* Hfiles store the rows as sorted KeyValues on disk.
+
+The *MemStore* stores updates in memory as sorted KeyValues, the same as it would be stored in an HFile. There is one MemStore per column family.
+When the MemStore accumulates enough data, the entire sorted set is written to a new HFile in HDFS. HBase uses multiple HFiles per column family.
+
+*Read Merge*
+	1. First, the scanner looks for the Row cells in the Block cache - the read cache. Recently Read Key Values are cached here, and Least Recently Used are evicted when memory is needed.
+	2. Next, the scanner looks in the MemStore, the write cache in memory containing the most recent writes.
+	3. If the scanner does not find all of the row cells in the MemStore and Block Cache, then HBase will use the Block Cache indexes and bloom filters to load HFiles into memory, which may contain the target row cells.
+
+*Read amplification*
+
+*HBase Minor Compaction*
+
+*HBase Major Compaction*: Major compaction merges and rewrites all the HFiles in a region to one HFile per column family, and in the process, drops deleted or expired cells. This is called *write amplification*.
+
+*Region Split*: Both child regions are opened in parallel on the same Region server, and then the split is reported to the HMaster.
