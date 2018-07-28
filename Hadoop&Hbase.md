@@ -21,6 +21,8 @@ readlink -f /usr/bin/java | sed "s:bin/java::"
 
 }
 Hbase{
+
 https://www.tutorialspoint.com/hbase/hbase_installation.htm
 https://medium.com/@yzhong.cs/hbase-installation-step-by-step-guide-cb73381a7a4c
+its better to use java 8
 }
