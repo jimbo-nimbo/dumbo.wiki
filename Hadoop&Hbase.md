@@ -1,7 +1,15 @@
 Hadoop link
-http://www-eu.apache.org/dist/hadoop/common/hadoop-3.0.3/hadoop-3.0.3.tar.gz 
+file : http://www-eu.apache.org/dist/hadoop/common/hadoop-3.0.3/hadoop-3.0.3.tar.gz 
 https://www.digitalocean.com/community/tutorials/how-to-spin-up-a-hadoop-cluster-with-digitalocean-droplets#prerequisites
 https://www.digitalocean.com/community/tutorials/how-to-install-hadoop-in-stand-alone-mode-on-ubuntu-18-04 👍  : but doesn't have config files of hadop, find config file in link before this one
+
+if you get connection problem because of port 22 : http://blog.dongjinleekr.com/changing-port-no-of-hadoop-cluster/
+and use OPT 
+
+if you get "server: Permission denied, please try again.
+server: Permission denied (publickey,password)."
+
+make ssh key and add it to all roots and sudo users of master and nodes
 
 install some ssh tools
 sudo apt-get install openssh-server openssh-client
