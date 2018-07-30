@@ -14,6 +14,8 @@ make ssh key and add it to all roots and sudo users of master and nodes
 install some ssh tools
 sudo apt-get install openssh-server openssh-client
 
+NEVER EVER use same hostname on your servers :!!!!!
+
 Useful command: {
 
 find java dir:
