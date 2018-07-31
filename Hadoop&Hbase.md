@@ -51,7 +51,7 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
 export HBASE_MANAGES_ZK=true
 
 hbase-site.xml
-
+`
 <property>
     <name>hbase.rootdir</name>
     <value>hdfs://nimbo1:9000/hbase</value>
@@ -105,6 +105,25 @@ yarn-site
         <name>yarn.resourcemanager.hostname</name>
         <value>nimbo1</value>
     </property>
+
+mapered-site.xml
+<property>`
+        <name>mapreduce.jobtracker.address</name>
+        <value>nimbo1:54311</value>
+    </property>
+
+    <property>
+        <name>mapreduce.framework.name</name>
+        <value>yarn</value>
+    </property>
+
+core-site.xml
+
+    <property>
+        <name>fs.defaultFS</name>
+        <value>hdfs://nimbo1:9000</value>
+    </property>
+
 
 }
 
