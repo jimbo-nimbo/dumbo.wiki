@@ -41,4 +41,44 @@ export HBASE_SSH_OPTS="-p 3031"
 use this
 
 clean zookeeper data and hbase data Always you change
+
+
+hbase-env.sh
+export HBASE_SSH_OPTS="-p 3031"
+
+export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
+
+export HBASE_MANAGES_ZK=true
+
+hbase-site.xml
+<property>
+    <name>hbase.rootdir</name>
+    <value>hdfs://nimbo1:9000/hbase</value>
+  </property>
+
+<property>
+        <name>hbase.tmp.dir</name>
+        <value>/home/nimbo/hadoop-data/hbase/tmp</value>
+</property>
+
+<property>
+  <name>hbase.zookeeper.property.dataDir</name>
+  <value>/home/nimbo/hadoop-data/hbase-zookeeper</value>
+</property>
+
+  <property>
+    <name>hbase.unsafe.stream.capability.enforce</name>
+    <value>false</value>
+  </property>
+
+<property>
+      <name>hbase.zookeeper.property.clientPort</name>
+      <value>2185</value>
+ </property>
+
+<property>
+  <name>hbase.cluster.distributed</name>
+  <value>true</value>
+</property>
 }
+
