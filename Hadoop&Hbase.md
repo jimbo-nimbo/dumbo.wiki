@@ -51,6 +51,7 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
 export HBASE_MANAGES_ZK=true
 
 hbase-site.xml
+
 <property>
     <name>hbase.rootdir</name>
     <value>hdfs://nimbo1:9000/hbase</value>
@@ -80,5 +81,6 @@ hbase-site.xml
   <name>hbase.cluster.distributed</name>
   <value>true</value>
 </property>
+
 }
 
