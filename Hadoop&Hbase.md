@@ -124,6 +124,32 @@ core-site.xml
         <value>hdfs://nimbo1:9000</value>
     </property>
 
+hadoop-env.sh
+`
+export HADOOP_SSH_OPTS="-p 3031"
+export HDFS_NAMENODE_USER="nimbo"
+export HDFS_DATANODE_USER="nimbo"
+export HDFS_SECONDARYNAMENODE_USER="nimbo"
+export YARN_RESOURCEMANAGER_USER="nimbo"
+export YARN_NODEMANAGER_USER="nimbo"
+`
 
+hdfs-site.xml
+`
+
+<property>
+        <name>dfs.replication</name>
+        <value>2</value>
+    </property>
+    <property>
+        <name>dfs.namenode.name.dir</name>
+        <value>file:///home/nimbo/hadoop-data/name-node</value>
+    </property>
+        <property>
+        <name>dfs.datanode.data.dir</name>
+        <value>file:///home/nimbo/hadoop-data/data-node</value>
+    </property>
+
+`
 }
 
