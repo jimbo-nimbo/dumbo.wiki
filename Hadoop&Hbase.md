@@ -86,5 +86,7 @@ hbase-site.xml
   <value>true</value>
 </property>
 
+its a real .... . in master there is no  hbase.zookeeper.quorum  but it is in node 
+
 }
 
