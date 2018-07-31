@@ -57,20 +57,24 @@ hbase-site.xml
     <value>hdfs://nimbo1:9000/hbase</value>
   </property>
 
+
 <property>
         <name>hbase.tmp.dir</name>
         <value>/home/nimbo/hadoop-data/hbase/tmp</value>
 </property>
+
 
 <property>
   <name>hbase.zookeeper.property.dataDir</name>
   <value>/home/nimbo/hadoop-data/hbase-zookeeper</value>
 </property>
 
+
   <property>
     <name>hbase.unsafe.stream.capability.enforce</name>
     <value>false</value>
   </property>
+
 
 <property>
       <name>hbase.zookeeper.property.clientPort</name>
