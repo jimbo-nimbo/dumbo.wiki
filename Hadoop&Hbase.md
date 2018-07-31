@@ -33,4 +33,12 @@ https://medium.com/@yzhong.cs/hbase-installation-step-by-step-guide-cb73381a7a4c
 its better to use java 8
 
 export HBASE_SSH_OPTS="-p 3031"
+<property>
+        <name>hbase.tmp.dir</name>
+        <value>/hbase/tmp</value>
+        <description>Temporary directory on the local filesystem.</description>
+</property>
+use this
+
+clean zookeeper data and hbase data Always you change
 }
