@@ -1,3 +1,4 @@
+First start with   in the name of God
 We've got 3 servers that are going the be named *changiz*, *teymoor* and *eskandar*.
 
 ## Setting up `/etc/hosts`
