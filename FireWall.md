@@ -7,7 +7,7 @@ after install first open port the enable it.
 `sudo ufw enable`
 
 
-as V said "use Iptable *****"
+as V said "use iptables *****"
 
 first open your trust port then close others :)
 
