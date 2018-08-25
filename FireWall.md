@@ -13,7 +13,9 @@ first open your trusted port then close others :)
 
 iptables 
 
-`-A INPUT -p tcp -m tcp --dport 3031 -j ACCEPT`
+`-A INPUT -p tcp -m tcp --dport *** -j ACCEPT`
+
+`-A OUTPUT -p tcp --sport *** -m state --state ESTABLISHED -j ACCEPT`
 
 `iptables -A INPUT -p tcp -syn -j DROP`
 
