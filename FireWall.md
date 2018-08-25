@@ -13,7 +13,7 @@ first open your trusted port then close others :)
 
 iptables 
 
-`iptables -A INPUT -p tcp —syn —destination-port 22 -j ACCEPT`
+`-A INPUT -p tcp -m tcp --dport 3031 -j ACCEPT`
 
 `iptables -A INPUT -p tcp -syn -j DROP`
 
