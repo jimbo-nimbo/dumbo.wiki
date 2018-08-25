@@ -43,4 +43,4 @@ Host alexander
 ```
 
 ## Everything should be fine
-Now you can run `ssh genghis` and you should be logged in by your own user.
+Now you can run `ssh hitler` and you should be logged in by your own user.
