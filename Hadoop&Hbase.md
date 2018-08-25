@@ -1,3 +1,7 @@
+first of Every thing, just look at these compatibility table, then continue
+
+http://hbase.apache.org/book.html#hadoop
+
 Hadoop link
 file : http://www-eu.apache.org/dist/hadoop/common/hadoop-3.0.3/hadoop-3.0.3.tar.gz 
 
