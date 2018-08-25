@@ -17,6 +17,8 @@ iptables
 
 `-A INPUT -p tcp -m tcp --dport *** -j ACCEPT`
 
+`-A OUTPUT -p tcp --sport *** -m state --state ESTABLISHED -j ACCEPT`
+
 `iptables -A INPUT -m conntrack -j ACCEPT  --ctstate RELATED,ESTABLISHED`
 
 `iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT`
@@ -30,8 +32,6 @@ iptables
 `iptables -A FORWARD -m state --state ESTABLISHED,RELATED -j ACCEPT`
 
 `iptables -A FORWARD -j DROP`
-
-`-A OUTPUT -p tcp --sport *** -m state --state ESTABLISHED -j ACCEPT`
 
 `-A INPUT -j REJECT`
 
