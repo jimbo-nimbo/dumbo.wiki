@@ -1,18 +1,18 @@
 First start with   in the name of God
-We've got 3 servers that are going the be named *genghis*, *hitler* and *alexander*.
+We've got 3 servers that are going the be named *hitler*, *genghis* and *alexander*.
 
 ## Setting up `/etc/hosts`
 Put the following at the end of `/etc/hosts` file on your local machine.
 ```
-<server1-ip> genghis
-<server2-ip> hitler
+<server1-ip> hitler
+<server2-ip> genghis
 <server3-ip> alexander
 ```
 
 ## Creating new user on servers
-In this section, everything we do should be done on all 3 servers. We are going to demonstrate the steps via server 1, *genghis*, as an example.
+In this section, everything we do should be done on all 3 servers. We are going to demonstrate the steps via server 1, *hitler*, as an example.
 ```
-$ ssh root@genghis -p 3031
+$ ssh root@hitler -p 3031
 # Now we're on the server
 $ adduser <your-username>
 # Now provide your new password and other information.
@@ -26,12 +26,12 @@ Note that your public SSH key can be found in `~/.ssh/id_rsa.pub` on your local 
 ## Setting up SSH config file
 Put the following in your own `~/.ssh/config` file:
 ```
-Host genghis
+Host hitler
     Hostname <server1-ip>
     User <your-username>
     Port 3031
 
-Host hitler
+Host genghis
     Hostname <server2-ip>
     User <your-username>
     Port 3031
