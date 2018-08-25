@@ -2,13 +2,41 @@ ufw : good firewall for linux
 
 after install first open port the enable it.
 
-sudo ufw allow from/to ip
+`sudo ufw allow from/to ip`
 
-sudo ufw enable
+`sudo ufw enable`
 
 
 as V said "use Iptable *****"
 
 first open your trust port then close others :)
 
+iptables 
+
 `iptables -A INPUT -p tcp —syn —destination-port 22 -j ACCEPT`
+
+`iptables -A INPUT -p tcp -syn -j DROP`
+
+`-A INPUT -j REJECT`
+
+`-A FORWARD -j REJECT`
+
+`-A OUTPUT -j REJECT`
+
+to log droped connections : 
+
+`iptables -A logdrop -J LOG`
+
+
+`iptables -A logdrop -J DROP`
+
+disable portscanners : 
+
+`iptables -A port-scan -p tcp —tcp-flags SYN,ACK,FIN,RST RST -m limit —limit 1/s -j RETURN`
+
+`iptables -A port-scan -j DROP`
+
+
+sources : 
+
+https://www.techrepublic.com/blog/10-things/10-iptables-rules-to-help-secure-your-linux-box/
