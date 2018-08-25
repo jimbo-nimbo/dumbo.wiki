@@ -9,7 +9,7 @@ after install first open port the enable it.
 
 as V said "use iptables *****"
 
-first open your trust port then close others :)
+first open your trusted port then close others :)
 
 iptables 
 
