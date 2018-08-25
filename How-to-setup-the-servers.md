@@ -4,9 +4,9 @@ We've got 3 servers that are going the be named *changiz*, *teymoor* and *eskand
 ## Setting up `/etc/hosts`
 Put the following at the end of `/etc/hosts` file on your local machine.
 ```
-<server1-ip> changiz
-<server2-ip> teymoor
-<server3-ip> eskandar
+<server1-ip> genghis
+<server2-ip> hitler
+<server3-ip> alexander
 ```
 
 ## Creating new user on servers
