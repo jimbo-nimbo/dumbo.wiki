@@ -33,8 +33,6 @@ iptables
 
 `-A OUTPUT -p tcp --sport *** -m state --state ESTABLISHED -j ACCEPT`
 
-`iptables -A INPUT -p tcp -syn -j DROP`
-
 `-A INPUT -j REJECT`
 
 `-A FORWARD -j REJECT`
