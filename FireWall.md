@@ -11,6 +11,8 @@ as V said "use iptables *****"
 
 first open your trusted port then close others :)
 
+drop just don't care that packet but reject, send a failure respond. drop hides open and close port :)
+
 iptables 
 
 `-A INPUT -p tcp -m tcp --dport *** -j ACCEPT`
@@ -39,6 +41,13 @@ iptables
 
 `-A OUTPUT -j REJECT`
 
+
+allowing loopback
+
+`-A INPUT -i lo -j ACCEPT`
+
+`-A OUTPUT -o lo -j ACCEPT`
+
 to log droped connections : 
 
 `iptables -A logdrop -J LOG`
@@ -52,6 +61,11 @@ disable portscanners :
 
 `iptables -A port-scan -j DROP`
 
+open specific ip:
+
+`iptables -I INPUT -p tcp -s XXX.XXX.XXX.XXX -j ACCEPT`
+
+`iptables -I OUTPUT -p tcp -d  XXX.XXX.XXX.XXX -j ACCEPT`
 
 sources : 
 
