@@ -1,4 +1,5 @@
-First start with   in the name of God
+Edit: First start with the name of God.
+
 We've got 3 servers that are going the be named *hitler*, *genghis* and *alexander*.
 
 ## Setting up `/etc/hosts`
