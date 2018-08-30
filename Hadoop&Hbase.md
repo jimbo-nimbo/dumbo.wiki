@@ -28,6 +28,12 @@ readlink -f /usr/bin/java | sed "s:bin/java::"
 
 }
 Hbase{
+
+to optimize the performance read this :
+
+http://hbase.apache.org/0.94/book/performance.html
+
+
 just use the apache doc and edit these :  hbase-site, hbase-env, regionserver, backupmaster
 
 https://www.tutorialspoint.com/hbase/hbase_installation.htm
