@@ -28,3 +28,10 @@ our config :
 `http.port: ***`
 
 `discovery.zen.ping.unicast.hosts: ["***", "***"]`
+
+
+cronjobs : 
+
+`01 * * * * hbase /usr/local/Hbase/bin/start-hbase.sh`
+
+`01 * * * * root systemctl start elasticsearch.service`
