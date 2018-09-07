@@ -35,3 +35,8 @@ cronjobs :
 `01 * * * * hbase /usr/local/Hbase/bin/start-hbase.sh`
 
 `01 * * * * root systemctl start elasticsearch.service`
+
+
+ES_JAVA_OPTS="-Xms10g -Xmx10g" : heap memory settings
+
+bootstrap.mlockall: true
