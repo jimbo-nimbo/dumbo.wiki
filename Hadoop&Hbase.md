@@ -172,3 +172,11 @@ hdfs-site.xml
 
 `}`
 
+
+for special config(advance) like gc setting and xmx, xms heap memory use this link : 
+
+
+https://www.ibm.com/support/knowledgecenter/en/SSCRJT_5.0.1/com.ibm.swg.im.bigsql.analyze.doc/doc/bigsql_gentune.html
+
+also use hbase apache main doc
+
