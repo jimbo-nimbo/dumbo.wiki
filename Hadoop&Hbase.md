@@ -180,3 +180,6 @@ https://www.ibm.com/support/knowledgecenter/en/SSCRJT_5.0.1/com.ibm.swg.im.bigsq
 
 also use hbase apache main doc
 
+good and full hbase configs  :  
+
+https://github.com/apache/hbase/blob/master/hbase-common/src/main/resources/hbase-default.xml
